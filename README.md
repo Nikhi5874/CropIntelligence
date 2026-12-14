@@ -272,4 +272,7 @@ Reported performance metrics are tied to their specified evaluation partitions. 
 
 **Project:** CropIntelligence
 **Research domain:** Agricultural AI / Machine Learning / Remote Sensing
-**Primary methods:** Sentinel-2 time-series feature engineering, Random Forest classification, geographic external evaluation, distribution-shift analysis, and error analysis.
+**Primary methods:** Sentinel-2 time-series feature engineering, Random Forest classification, geographic external evaluation, distribution-shift analysis, and error analysis. 
+## Dashboard Preview
+
+![CropIntelligence Dashboard](reports/cropintelligence_dashboard.png)
