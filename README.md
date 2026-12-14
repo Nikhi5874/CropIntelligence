@@ -101,11 +101,11 @@ The results indicate a difference in performance between the development and ext
 
 ## 5. Research Experiments
 
-### RF-09 â€” External Geographic Evaluation
+### RF-09 - External Geographic Evaluation
 
 Evaluated the selected FRH01 model on FRH02 to investigate geographic generalization without retraining on the external region.
 
-### RF-10 â€” Cross-Region Feature Distribution Analysis
+### RF-10 - Cross-Region Feature Distribution Analysis
 
 Compared 114 extracted features between FRH01 and FRH02.
 
@@ -116,19 +116,19 @@ Compared 114 extracted features between FRH01 and FRH02.
 
 The largest overall shifts were observed in temporal vegetation-index change features, particularly NDVI and NDRE first-to-last change.
 
-### RF-11B â€” Importance-Weighted Distribution Shift
+### RF-11B - Importance-Weighted Distribution Shift
 
 Combined RF-06 feature importance with normalized distribution-shift statistics to prioritize features for further investigation.
 
 `NDMI_mean` ranked first in the global exploratory combined score.
 
-### RF-12 â€” Class-Wise Importance-Weighted Shift
+### RF-12 - Class-Wise Importance-Weighted Shift
 
 Extended the RF-11B analysis across six individual classes, producing 630 class-feature comparisons.
 
 `NDMI_slope_per_day` ranked first in four classes.
 
-### RF-13 â€” Error-Conditioned Feature Analysis
+### RF-13 - Error-Conditioned Feature Analysis
 
 Compared features from correctly and incorrectly classified FRH02 fields within each actual class.
 
@@ -188,53 +188,53 @@ streamlit run dashboard/app.py
 
 ```text
 CropIntelligence/
-â”‚
-â”œâ”€â”€ dashboard/
-â”‚   â””â”€â”€ app.py
-â”‚
-â”œâ”€â”€ data/
-â”‚   â”œâ”€â”€ raw/
-â”‚   â”œâ”€â”€ processed/
-â”‚   â””â”€â”€ external/
-â”‚
-â”œâ”€â”€ models/
-â”‚   â””â”€â”€ rf06/
-â”‚
-â”œâ”€â”€ notebooks/
-â”‚
-â”œâ”€â”€ reports/
-â”‚   â”œâ”€â”€ frh02_external_evaluation/
-â”‚   â”œâ”€â”€ rf04/
-â”‚   â”œâ”€â”€ rf05/
-â”‚   â”œâ”€â”€ rf06/
-â”‚   â”œâ”€â”€ rf06_test_evaluation/
-â”‚   â”œâ”€â”€ rf07_error_analysis/
-â”‚   â”œâ”€â”€ rf09/
-â”‚   â”œâ”€â”€ rf10/
-â”‚   â”œâ”€â”€ rf11b/
-â”‚   â”œâ”€â”€ rf12/
-â”‚   â”œâ”€â”€ rf13/
-â”‚   â””â”€â”€ CROPINTELLIGENCE_RF10_RF13_CONSOLIDATED_RESEARCH_REPORT.md
-â”‚
-â”œâ”€â”€ src/
-â”‚   â”œâ”€â”€ data/
-â”‚   â”œâ”€â”€ evaluation/
-â”‚   â”œâ”€â”€ features/
-â”‚   â””â”€â”€ training/
-â”‚
-â”œâ”€â”€ requirements.txt
-â”œâ”€â”€ .gitignore
-â””â”€â”€ README.md
+|
+|-- dashboard/
+|   \-- app.py
+|
+|-- data/
+|   |-- raw/
+|   |-- processed/
+|   \-- external/
+|
+|-- models/
+|   \-- rf06/
+|
+|-- notebooks/
+|
+|-- reports/
+|   |-- frh02_external_evaluation/
+|   |-- rf04/
+|   |-- rf05/
+|   |-- rf06/
+|   |-- rf06_test_evaluation/
+|   |-- rf07_error_analysis/
+|   |-- rf09/
+|   |-- rf10/
+|   |-- rf11b/
+|   |-- rf12/
+|   |-- rf13/
+|   \-- CROPINTELLIGENCE_RF10_RF13_CONSOLIDATED_RESEARCH_REPORT.md
+|
+|-- src/
+|   |-- data/
+|   |-- evaluation/
+|   |-- features/
+|   \-- training/
+|
+|-- requirements.txt
+|-- .gitignore
+\-- README.md
 ```
 
 **Directory responsibilities:**
 
-- `dashboard/` â€” interactive Streamlit application.
-- `data/` â€” raw, processed and external datasets.
-- `models/` â€” locally generated model artifacts.
-- `notebooks/` â€” exploratory analysis.
-- `reports/` â€” experiment reports, evaluation outputs and research findings.
-- `src/` â€” reusable data, feature-engineering, training and evaluation code.
+- `dashboard/` - interactive Streamlit application.
+- `data/` - raw, processed and external datasets.
+- `models/` - locally generated model artifacts.
+- `notebooks/` - exploratory analysis.
+- `reports/` - experiment reports, evaluation outputs and research findings.
+- `src/` - reusable data, feature-engineering, training and evaluation code.
 
 Large datasets, virtual environments and model artifacts are excluded from the Git repository.
 
