@@ -276,3 +276,21 @@ Reported performance metrics are tied to their specified evaluation partitions. 
 ## Dashboard Preview
 
 ![CropIntelligence Dashboard](reports/cropintelligence_dashboard.png)
+
+## Model Performance
+
+The selected Random Forest model was evaluated on a reserved FRH01 test partition and an independent FRH02 geographical region.
+
+![Model Performance](reports/model_performance.png)
+
+## Classification Report
+
+Class-wise precision, recall, F1-score and support across the six crop classes.
+
+![Classification Report](reports/classification_report.png)
+
+## Confusion Matrix
+
+Visual analysis of correct and incorrect crop-class predictions.
+
+![Confusion Matrix](reports/confusion_matrix.png)
