@@ -1,0 +1,7 @@
+actual_class_id,actual_class,population_fields,population_correct,population_incorrect,population_error_rate,sampled_correct,sampled_incorrect,features_analyzed,mean_absolute_smd,top_1_feature,top_1_absolute_smd,top_2_feature,top_3_feature
+0,barley,10736,6885,3851,0.35869970193740686,500,500,105,0.19335978561117323,spring_B8_mean,1.1883649030423198,spring_B8A_mean,spring_B7_mean
+1,wheat,15026,12180,2846,0.1894050312791162,500,500,105,0.36845951245551534,spring_B8A_mean,0.9954583084129176,spring_B8_mean,spring_B7_mean
+2,rapeseed,2349,1906,443,0.18859088974031502,500,443,105,0.33623628902864205,NDMI_slope_per_day,2.565643709767321,NDVI_slope_per_day,NDRE_slope_per_day
+3,corn,36620,34728,1892,0.05166575641725833,500,500,105,0.23412347646071277,spring_B8_mean,1.0667634640325039,spring_B8A_mean,spring_B7_mean
+7,permanent meadows,36536,15413,21123,0.57814210641559,500,500,105,0.3113930039992993,spring_B8_mean,1.1176807739458974,spring_B8A_mean,spring_B7_mean
+8,temporary meadows,39143,27867,11276,0.2880719413432798,500,500,105,0.2653930122520495,spring_B8A_mean,1.1675553977390185,spring_B8_mean,B8A_mean

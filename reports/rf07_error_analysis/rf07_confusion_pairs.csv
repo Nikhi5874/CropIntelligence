@@ -1,0 +1,31 @@
+actual_class,predicted_class,error_count,percentage_of_all_errors
+temporary meadows,permanent meadows,2122,0.32817816269718525
+permanent meadows,temporary meadows,1634,0.2527064645839777
+barley,wheat,588,0.09093721002165171
+wheat,barley,366,0.05660377358490566
+temporary meadows,barley,241,0.03727188369935045
+temporary meadows,corn,200,0.03093102381688834
+temporary meadows,wheat,175,0.027064645839777298
+permanent meadows,corn,117,0.018094648932879678
+corn,wheat,115,0.017785338694710794
+corn,permanent meadows,106,0.01639344262295082
+barley,temporary meadows,76,0.011753789050417568
+barley,corn,76,0.011753789050417568
+wheat,corn,76,0.011753789050417568
+permanent meadows,wheat,70,0.010825858335910918
+corn,temporary meadows,66,0.010207237859573151
+corn,barley,59,0.00912465202598206
+wheat,permanent meadows,51,0.007887411073306526
+rapeseed,wheat,42,0.006495515001546551
+wheat,temporary meadows,42,0.006495515001546551
+permanent meadows,barley,41,0.006340859882462109
+barley,permanent meadows,39,0.006031549644293226
+rapeseed,barley,34,0.005258274048871018
+barley,rapeseed,33,0.005103618929786576
+corn,rapeseed,28,0.004330343334364367
+wheat,rapeseed,21,0.0032477575007732757
+temporary meadows,rapeseed,16,0.0024744819053510673
+rapeseed,temporary meadows,15,0.0023198267862666253
+rapeseed,permanent meadows,7,0.0010825858335910918
+rapeseed,corn,6,0.0009279307145066501
+permanent meadows,rapeseed,4,0.0006186204763377668

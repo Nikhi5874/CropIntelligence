@@ -1,0 +1,32 @@
+{
+    "experiment": "Six-class Random Forest",
+    "class_ids": [
+        0,
+        1,
+        2,
+        3,
+        7,
+        8
+    ],
+    "class_names": [
+        "barley",
+        "wheat",
+        "rapeseed",
+        "corn",
+        "permanent meadows",
+        "temporary meadows"
+    ],
+    "input_features": 10,
+    "summary_features": 40,
+    "feature_extraction": [
+        "mean",
+        "std",
+        "min",
+        "max"
+    ],
+    "split": "StratifiedGroupKFold, first of five folds",
+    "random_state": 42,
+    "accuracy": 0.5587978726397839,
+    "train_records": 142147,
+    "test_records": 35537
+}

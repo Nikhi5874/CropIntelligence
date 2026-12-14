@@ -1,0 +1,69 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.Python
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Environment and secrets
+.env
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large datasets
+data/raw/
+data/processed/
+data/external/
+
+# Model artifacts
+models/*.joblib
+models/**/*.joblib
+
+# Temporary files and logs
+*.log
+*.tmp
+
+ # Detailed research data - retained locally
+reports/rf10/rf10_feature_distributions.csv
+reports/rf13/rf13_sampled_feature_values.csv
+reports/frh02_external_evaluation/frh02_external_predictions.csv
+
+# Detailed prediction outputs
+reports/**/rf*_predictions.csv
+reports/**/rf*_incorrect_predictions.csv
+reports/**/rf*_error_predictions.csv
+
+# Local dashboard backups
+dashboard/app.py.backup_
+dashboard/app_RF10_RF13.py
+dashboard/app_verified_2026-12-14.py
+
+# Duplicate research report
+reports/CROPINTELLIGENCE_RESEARCH_RESULTS copy.md
+
+# Split manifests - retain locally
+reports/**/rf*_split_manifest.csv
+
+# Detailed prediction folders
+reports/batch_predictions/
+reports/predictions/
+
+# Individual failed-field records
+reports/frh02_external_evaluation/frh02_failed_fields.csv
+
+# Third-party source reference
+breizhcrops_source.txt
+# UTF-16 code inspection artifact
+reports/rf04/rf04_code_inspection.txt

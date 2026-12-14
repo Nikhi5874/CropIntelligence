@@ -1,0 +1,13 @@
+                   precision    recall  f1-score   support
+
+           barley       0.30      0.20      0.24      2610
+            wheat       0.46      0.50      0.48      6076
+         rapeseed       0.51      0.50      0.50      1119
+             corn       0.69      0.72      0.70      8801
+         orchards       0.05      0.01      0.02       188
+permanent meadows       0.43      0.50      0.46      6528
+temporary meadows       0.62      0.56      0.59     10403
+
+         accuracy                           0.55     35725
+        macro avg       0.44      0.43      0.43     35725
+     weighted avg       0.55      0.55      0.54     35725

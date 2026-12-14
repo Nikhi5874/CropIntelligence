@@ -1,0 +1,104 @@
+{
+    "experiment": "RF-12",
+    "model": "RF-06B_105_balanced",
+    "selected_features": 105,
+    "classes": {
+        "barley": {
+            "top_feature": "NDMI_mean",
+            "top_score": 0.02189992902630473,
+            "top_10_features": [
+                "NDMI_mean",
+                "NDMI_min",
+                "NDMI_slope_per_day",
+                "NDRE_std",
+                "NDMI_peak_elapsed_day",
+                "NDVI_slope_per_day",
+                "spring_B4_mean",
+                "NDMI_std",
+                "NDVI_mean",
+                "spring_B5_mean"
+            ]
+        },
+        "corn": {
+            "top_feature": "NDMI_slope_per_day",
+            "top_score": 0.03878723021245955,
+            "top_10_features": [
+                "NDMI_slope_per_day",
+                "NDMI_std",
+                "NDVI_mean",
+                "NDMI_min",
+                "NDVI_slope_per_day",
+                "NDMI_mean",
+                "NDRE_mean",
+                "spring_B12_mean",
+                "summer_B7_mean",
+                "spring_B11_mean"
+            ]
+        },
+        "permanent meadows": {
+            "top_feature": "NDMI_slope_per_day",
+            "top_score": 0.024682289727985092,
+            "top_10_features": [
+                "NDMI_slope_per_day",
+                "NDVI_slope_per_day",
+                "NDMI_std",
+                "NDVI_mean",
+                "spring_B8_mean",
+                "spring_B8A_mean",
+                "NDMI_mean",
+                "spring_B7_mean",
+                "summer_B11_mean",
+                "summer_B7_mean"
+            ]
+        },
+        "rapeseed": {
+            "top_feature": "NDVI_mean",
+            "top_score": 0.021563566069581975,
+            "top_10_features": [
+                "NDVI_mean",
+                "NDMI_slope_per_day",
+                "spring_B12_mean",
+                "NDMI_peak_elapsed_day",
+                "spring_B11_mean",
+                "NDRE_std",
+                "NDRE_mean",
+                "NDMI_min",
+                "spring_B4_mean",
+                "spring_B2_mean"
+            ]
+        },
+        "temporary meadows": {
+            "top_feature": "NDMI_slope_per_day",
+            "top_score": 0.029469166889824937,
+            "top_10_features": [
+                "NDMI_slope_per_day",
+                "NDVI_slope_per_day",
+                "spring_B8_mean",
+                "NDMI_std",
+                "spring_B8A_mean",
+                "NDVI_mean",
+                "NDMI_mean",
+                "summer_B5_mean",
+                "summer_B11_mean",
+                "summer_B12_mean"
+            ]
+        },
+        "wheat": {
+            "top_feature": "NDMI_slope_per_day",
+            "top_score": 0.0422669184712022,
+            "top_10_features": [
+                "NDMI_slope_per_day",
+                "NDMI_mean",
+                "NDMI_peak_elapsed_day",
+                "NDVI_mean",
+                "NDRE_std",
+                "spring_B7_mean",
+                "spring_B8_mean",
+                "NDMI_min",
+                "spring_B6_mean",
+                "spring_B12_mean"
+            ]
+        }
+    },
+    "method": "Within-class normalized absolute SMD and KS, equally weighted and multiplied by normalized RF06 feature importance."
+}

@@ -1,0 +1,42 @@
+{
+    "experiment": "RF-06 final test evaluation",
+    "dataset": "BreizhCrops",
+    "region": "frh01",
+    "year": 2017,
+    "level": "L2A",
+    "model_path": "C:\\Users\\LENOVO\\CropIntelligence\\models\\rf06\\rf06_selected_model.joblib",
+    "selected_experiment": "RF-06B_105_balanced",
+    "selected_feature_count": 105,
+    "selected_class_weight": "balanced",
+    "class_ids": [
+        0,
+        1,
+        2,
+        3,
+        7,
+        8
+    ],
+    "class_names": {
+        "0": "barley",
+        "1": "wheat",
+        "2": "rapeseed",
+        "3": "corn",
+        "7": "permanent meadows",
+        "8": "temporary meadows"
+    },
+    "test_records": 25385,
+    "test_accuracy": 0.7452826472326177,
+    "test_macro_f1": 0.7421159795831945,
+    "test_weighted_f1": 0.744170775561287,
+    "prediction_seconds": 2.3958609104156494,
+    "test_evaluated": true,
+    "methodology_notes": [
+        "The saved RF-06 model was loaded without retraining.",
+        "The exact saved feature order and selected feature indices were verified.",
+        "Only fields assigned to the reserved test partition were evaluated.",
+        "No model tuning or feature selection was performed using test results.",
+        "The same reserved test partition was previously evaluated during RF-04.",
+        "Therefore, this is an RF-06 test evaluation but not a pristine project-wide holdout.",
+        "Results should be interpreted with that historical test-set exposure in mind."
+    ]
+}

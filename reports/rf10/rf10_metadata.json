@@ -1,0 +1,47 @@
+{
+    "experiment": "RF-10",
+    "title": "Cross-Region Feature Distribution Analysis",
+    "regions": [
+        "frh01",
+        "frh02"
+    ],
+    "year": 2017,
+    "level": "L2A",
+    "feature_count": 114,
+    "sample_per_class_per_region": 1000,
+    "random_state": 42,
+    "batch_size": 250,
+    "class_ids": [
+        0,
+        1,
+        2,
+        3,
+        7,
+        8
+    ],
+    "class_names": {
+        "0": "barley",
+        "1": "wheat",
+        "2": "rapeseed",
+        "3": "corn",
+        "7": "permanent meadows",
+        "8": "temporary meadows"
+    },
+    "extraction": {
+        "frh01": {
+            "successful": 6000,
+            "failed": 0
+        },
+        "frh02": {
+            "successful": 6000,
+            "failed": 0
+        }
+    },
+    "total_sampled_fields": 12000,
+    "elapsed_minutes": 5.327,
+    "feature_extraction": "Exact RF06 114-feature implementation",
+    "comparison_methods": [
+        "Standardized mean difference",
+        "Kolmogorov-Smirnov statistic"
+    ]
+}

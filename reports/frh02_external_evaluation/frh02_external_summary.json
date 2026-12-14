@@ -1,0 +1,42 @@
+{
+    "experiment": "RF06 FRH02 external regional evaluation",
+    "training_region": "frh01",
+    "evaluation_region": "frh02",
+    "year": 2017,
+    "level": "L2A",
+    "model_experiment": "RF-06B_105_balanced",
+    "model_path": "C:\\Users\\LENOVO\\CropIntelligence\\models\\rf06\\rf06_selected_model.joblib",
+    "selected_feature_count": 105,
+    "original_feature_count": 114,
+    "batch_size": 1000,
+    "requested_fields": 140410,
+    "successful_fields": 140410,
+    "failed_fields": 0,
+    "accuracy": 0.7049284239014315,
+    "macro_f1": 0.7163583431420603,
+    "weighted_f1": 0.6971089633655515,
+    "class_ids": [
+        0,
+        1,
+        2,
+        3,
+        7,
+        8
+    ],
+    "class_names": {
+        "0": "barley",
+        "1": "wheat",
+        "2": "rapeseed",
+        "3": "corn",
+        "7": "permanent meadows",
+        "8": "temporary meadows"
+    },
+    "methodology": [
+        "Model trained on FRH01 and evaluated on FRH02.",
+        "No model retraining or tuning was performed.",
+        "Original RF06 feature extraction was reproduced.",
+        "Saved 105-feature selection and ordering were verified.",
+        "Only the six RF06 classes were evaluated.",
+        "Failed fields were excluded from metrics and recorded separately."
+    ]
+}

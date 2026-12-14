@@ -1,0 +1,34 @@
+{
+    "experiment": "RF-11B",
+    "model": "RF-06B_105_balanced",
+    "source_regions": [
+        "FRH01",
+        "FRH02"
+    ],
+    "selected_feature_count": 105,
+    "ranking_method": "Normalized RF06 importance multiplied by the mean of normalized absolute SMD and normalized KS statistic.",
+    "top_20_features": [
+        "NDMI_mean",
+        "NDVI_mean",
+        "NDVI_slope_per_day",
+        "NDMI_peak_elapsed_day",
+        "NDMI_min",
+        "NDRE_std",
+        "summer_B11_mean",
+        "spring_B4_mean",
+        "summer_B12_mean",
+        "summer_B5_mean",
+        "summer_B4_mean",
+        "spring_B2_mean",
+        "spring_B12_mean",
+        "spring_B3_mean",
+        "summer_B7_mean",
+        "spring_B5_mean",
+        "NDMI_slope_per_day",
+        "NDRE_peak_elapsed_day",
+        "summer_B8_mean",
+        "NDMI_std"
+    ],
+    "top_feature": "NDMI_mean",
+    "top_combined_shift_score": 0.011633813361330184
+}

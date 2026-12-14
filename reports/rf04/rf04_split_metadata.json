@@ -1,0 +1,56 @@
+{
+    "experiment": "RF-04 grouped three-way split",
+    "dataset": "BreizhCrops",
+    "region": "frh01",
+    "year": 2017,
+    "level": "L2A",
+    "class_ids": [
+        0,
+        1,
+        2,
+        3,
+        7,
+        8
+    ],
+    "random_state": 42,
+    "split_method": "Two-stage StratifiedGroupKFold",
+    "outer_folds": 7,
+    "inner_folds": 6,
+    "total_fields": 177684,
+    "train_fields": 126916,
+    "validation_fields": 25383,
+    "test_fields": 25385,
+    "train_proportion": 0.7142792823214246,
+    "validation_proportion": 0.1428547308705342,
+    "test_proportion": 0.14286598680804125,
+    "train_validation_overlap": 0,
+    "train_test_overlap": 0,
+    "validation_test_overlap": 0,
+    "field_overlap": 0,
+    "class_distribution": {
+        "test": {
+            "0": 1865,
+            "1": 4340,
+            "2": 800,
+            "3": 6286,
+            "7": 4663,
+            "8": 7431
+        },
+        "train": {
+            "0": 9321,
+            "1": 21700,
+            "2": 3997,
+            "3": 31431,
+            "7": 23315,
+            "8": 37152
+        },
+        "validation": {
+            "0": 1865,
+            "1": 4340,
+            "2": 799,
+            "3": 6286,
+            "7": 4663,
+            "8": 7430
+        }
+    }
+}

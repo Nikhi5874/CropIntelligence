@@ -1,0 +1,31 @@
+actual_class,predicted_class,error_count
+permanent meadows,temporary meadows,19398
+temporary meadows,permanent meadows,7349
+barley,wheat,2481
+wheat,barley,2055
+temporary meadows,barley,1798
+temporary meadows,corn,1308
+barley,corn,802
+permanent meadows,corn,772
+temporary meadows,wheat,726
+corn,wheat,600
+permanent meadows,barley,532
+corn,temporary meadows,511
+wheat,corn,479
+permanent meadows,wheat,394
+barley,temporary meadows,392
+corn,permanent meadows,379
+corn,barley,308
+rapeseed,barley,202
+wheat,temporary meadows,194
+rapeseed,temporary meadows,112
+wheat,permanent meadows,106
+barley,rapeseed,97
+temporary meadows,rapeseed,95
+corn,rapeseed,94
+barley,permanent meadows,79
+rapeseed,corn,70
+rapeseed,wheat,45
+permanent meadows,rapeseed,27
+rapeseed,permanent meadows,14
+wheat,rapeseed,12

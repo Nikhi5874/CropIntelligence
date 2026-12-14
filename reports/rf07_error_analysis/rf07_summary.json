@@ -1,0 +1,44 @@
+{
+    "experiment": "RF-07 diagnostic error analysis",
+    "source_experiment": "RF-06 final test evaluation",
+    "test_records": 25385,
+    "correct_predictions": 18919,
+    "incorrect_predictions": 6466,
+    "overall_error_rate": 0.25471735276738233,
+    "original_test_accuracy": 0.7452826472326177,
+    "original_test_macro_f1": 0.7421159795831945,
+    "original_test_weighted_f1": 0.744170775561287,
+    "major_confusions": [
+        {
+            "actual_class": "barley",
+            "predicted_class": "wheat",
+            "error_count": 588,
+            "percentage_of_actual_class": 0.31528150134048255
+        },
+        {
+            "actual_class": "wheat",
+            "predicted_class": "barley",
+            "error_count": 366,
+            "percentage_of_actual_class": 0.08433179723502304
+        },
+        {
+            "actual_class": "permanent meadows",
+            "predicted_class": "temporary meadows",
+            "error_count": 1634,
+            "percentage_of_actual_class": 0.35041818571734934
+        },
+        {
+            "actual_class": "temporary meadows",
+            "predicted_class": "permanent meadows",
+            "error_count": 2122,
+            "percentage_of_actual_class": 0.28556048983986004
+        }
+    ],
+    "methodology_notes": [
+        "Uses existing RF-06 test predictions only.",
+        "No model training or tuning was performed.",
+        "No new test predictions were generated.",
+        "This is diagnostic analysis, not independent validation.",
+        "The test partition was previously evaluated during RF-04."
+    ]
+}
