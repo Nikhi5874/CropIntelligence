@@ -67,3 +67,10 @@ reports/frh02_external_evaluation/frh02_failed_fields.csv
 breizhcrops_source.txt
 # UTF-16 code inspection artifact
 reports/rf04/rf04_code_inspection.txt
+
+# Local project structure dump
+project_structure.txt
+
+# Local documentation backups
+README_backup_before_polish.md
+reports/CROPINTELLIGENCE_RF10_RF13_CONSOLIDATED_RESEARCH_REPORT_backup.md
